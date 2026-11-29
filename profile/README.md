@@ -45,3 +45,14 @@ Louvain brings your company's conversations, commitments and documents together.
 <img src="assets/logos/logos-claude-icon.svg" height="28" alt="Claude" title="Claude">&nbsp;&nbsp;
 <img src="assets/logos/openai-chatgpt.svg" height="28" alt="ChatGPT" title="ChatGPT">&nbsp;&nbsp;
 </p>
+
+Connect any MCP client to `https://louvain.ai/api/mcp` (OAuth sign-in): see [the agent docs](https://louvain.ai/docs/agents), or add [the Louvain app in ChatGPT](https://louvain.ai/chatgpt).
+
+### Open source
+
+| | |
+|---|---|
+| [**pg_rebac**](https://github.com/louvain-ai/pg_rebac) | Permission-aware SQL for Postgres: SpiceDB permissions enforced inside the query plan, before `order by` and `limit`. [pgrebac.com](https://pgrebac.com) · [PGXN](https://pgxn.org/dist/pg_rebac/) |
+| [**Louvain Engine**](https://github.com/louvain-ai/louvain-engine) | Permission-aware hybrid retrieval for agents and RAG, self-hosted, over MCP and HTTP. [louvain.ai/engine](https://louvain.ai/engine) |
+| [**claude-plugin**](https://github.com/louvain-ai/claude-plugin) · [**cursor-plugin**](https://github.com/louvain-ai/cursor-plugin) | Louvain for Claude and for Cursor. |
+| [**Models on Hugging Face**](https://huggingface.co/Louvain) | The embedder and reranker behind our EnterpriseRAG-Bench runs, Apache-2.0. |
